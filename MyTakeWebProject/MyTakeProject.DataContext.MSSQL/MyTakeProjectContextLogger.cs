@@ -9,7 +9,7 @@ namespace MyTakeProject.DataContext.MSSQL
 {
     public class MyTakeProjectContextLogger
     {
-        public static WriteLine(string message)
+        public static void WriteLine(string message)
         {
             string folder = Path.Combine(GetFolderPath(SpecialFolder.Desktop), "book-logs-mssql");
             if (!Directory.Exists(folder))

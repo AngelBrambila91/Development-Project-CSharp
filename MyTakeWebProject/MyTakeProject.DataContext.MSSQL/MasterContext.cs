@@ -5,6 +5,7 @@ using System.Runtime.InteropServices;
 using Internal;
 using Microsoft.EntityFrameworkCore;
 using MyTakeProject.DataContext.MSSQL;
+using MyTakeProject.EntityModels.Sql.Models;
 
 namespace MyTakeProject.EntityModels.Sql.Models;
 

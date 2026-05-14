@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using MyTakeProject.DataContext.MSSQL;
+using MyTakeProject.EntityModels.Sql.Models;
 
 namespace MyTakeProject.EntityModels;
 /// <summary>
@@ -18,7 +19,7 @@ namespace MyTakeProject.EntityModels;
     public static class MyTakeProjectContextExtensions
     {
         public static IServiceCollection AddMyTakeProjectContext(this IServiceCollection services, // The type to extend
-        stirng relativePath ="..",
+        string relativePath ="..",
         string databaseName = "master.db")
         {
             string path = Path.Combine(relativePath, databaseName);
